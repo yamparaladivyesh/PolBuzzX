@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import html2canvas from "html2canvas";
 import { jsPDF } from "jspdf";
 
-import { Users, Zap, Download } from "lucide-react";
+import { Zap, Download } from "lucide-react";
 
 import {
   ResponsiveContainer,
