@@ -1,0 +1,24 @@
+.chart-wrapper {
+  position: relative;
+
+  height: 220px;
+}
+
+.chart-center {
+  position: absolute;
+
+  top: 50%;
+  left: 50%;
+
+  transform: translate(-50%, -50%);
+
+  text-align: center;
+}
+
+.chart-center h2 {
+  font-size: 32px;
+}
+
+.chart-center p {
+  color: #94a3b8;
+}

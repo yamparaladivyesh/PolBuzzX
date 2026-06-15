@@ -1,0 +1,27 @@
+* {
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+}
+
+body {
+  font-family:
+    Inter,
+    sans-serif;
+
+  overflow-x: hidden;
+
+  background: #020617;
+}
+
+a {
+  text-decoration: none;
+}
+
+::-webkit-scrollbar {
+  width: 0;
+
+  background: transparent;
+}

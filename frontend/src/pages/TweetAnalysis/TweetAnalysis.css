@@ -1,0 +1,298 @@
+.tweet-analysis-page {
+
+  min-height: 100vh;
+
+  background:
+    radial-gradient(
+      circle at top left,
+      rgba(99,102,241,0.12),
+      transparent 30%
+    ),
+    #020617;
+
+  padding:
+    140px 20px 60px;
+
+  display: flex;
+
+  justify-content: center;
+}
+
+.tweet-analysis-container {
+
+  width: 100%;
+
+  max-width: 850px;
+
+  text-align: center;
+}
+
+/* TITLE */
+
+.tweet-analysis-container h1 {
+
+  font-size: 56px;
+
+  font-weight: 800;
+
+  margin-bottom: 18px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #6366F1,
+      #8B5CF6
+    );
+
+  background-clip: text;
+  -webkit-background-clip: text;
+
+  -webkit-text-fill-color: transparent;
+}
+
+.tweet-analysis-container p {
+
+  color: #94A3B8;
+
+  font-size: 18px;
+
+  line-height: 1.8;
+
+  max-width: 700px;
+
+  margin:
+    0 auto 50px;
+}
+
+/* INPUT BOX */
+
+.tweet-input-box {
+
+  background:
+    rgba(15,23,42,0.75);
+
+  border:
+    1px solid rgba(255,255,255,0.06);
+
+  backdrop-filter:
+    blur(14px);
+
+  border-radius: 26px;
+
+  padding: 28px;
+
+  box-shadow:
+    0 10px 40px rgba(0,0,0,0.25);
+}
+
+.tweet-input-box textarea {
+
+  width: 100%;
+
+  height: 170px;
+
+  resize: none;
+
+  border: none;
+
+  outline: none;
+
+  background:
+    rgba(2,6,23,0.9);
+
+  border-radius: 18px;
+
+  padding: 22px;
+
+  color: white;
+
+  font-size: 16px;
+
+  line-height: 1.8;
+
+  margin-bottom: 24px;
+
+  border:
+    1px solid rgba(255,255,255,0.04);
+}
+
+.tweet-input-box textarea::placeholder {
+
+  color: #64748B;
+}
+
+/* BUTTON */
+
+.tweet-input-box button {
+
+  background:
+    linear-gradient(
+      135deg,
+      #6366F1,
+      #8B5CF6
+    );
+
+  border: none;
+
+  color: white;
+
+  padding:
+    16px 34px;
+
+  border-radius: 14px;
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+
+  box-shadow:
+    0 0 25px rgba(99,102,241,0.3);
+}
+
+.tweet-input-box button:hover {
+
+  transform:
+    translateY(-2px);
+
+  box-shadow:
+    0 0 40px rgba(99,102,241,0.45);
+}
+
+/* RESULT CARD */
+
+.result-card {
+
+  margin-top: 40px;
+
+  background:
+    rgba(15,23,42,0.75);
+
+  border:
+    1px solid rgba(255,255,255,0.06);
+
+  backdrop-filter:
+    blur(14px);
+
+  border-radius: 26px;
+
+  padding: 32px;
+
+  text-align: left;
+
+  box-shadow:
+    0 10px 40px rgba(0,0,0,0.25);
+}
+
+/* HEADER */
+
+.sentiment-header {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 36px;
+}
+
+.sentiment-header h2 {
+
+  color: white;
+
+  font-size: 28px;
+}
+
+/* BADGE */
+
+.badge {
+
+  padding:
+    10px 20px;
+
+  border-radius: 999px;
+
+  font-size: 14px;
+
+  font-weight: 700;
+}
+
+.badge.positive {
+
+  background:
+    rgba(34,197,94,0.15);
+
+  color: #22C55E;
+}
+
+.badge.negative {
+
+  background:
+    rgba(239,68,68,0.15);
+
+  color: #EF4444;
+}
+
+.badge.neutral {
+
+  background:
+    rgba(234,179,8,0.15);
+
+  color: #EAB308;
+}
+
+/* CONFIDENCE */
+
+.confidence-section {
+
+  width: 100%;
+}
+
+.confidence-top {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  margin-bottom: 14px;
+
+  color: #CBD5E1;
+
+  font-size: 15px;
+}
+
+/* PROGRESS */
+
+.progress-bar {
+
+  width: 100%;
+
+  height: 16px;
+
+  background:
+    rgba(255,255,255,0.05);
+
+  border-radius: 999px;
+
+  overflow: hidden;
+}
+
+.progress-fill {
+
+  height: 100%;
+
+  border-radius: 999px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #6366F1,
+      #8B5CF6
+    );
+
+  transition: width 0.5s ease;
+}
