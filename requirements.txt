@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+scikit-learn
+pandas
+numpy
+nltk
+joblib
+python-dotenv
+tweepy
+matplotlib
+seaborn
+reportlab
+python-multipart
+pydantic
